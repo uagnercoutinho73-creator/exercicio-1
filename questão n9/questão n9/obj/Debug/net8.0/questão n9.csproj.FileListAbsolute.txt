@@ -1,0 +1,4 @@
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n9\questão n9\obj\Debug\net8.0\questão n9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n9\questão n9\obj\Debug\net8.0\questão n9.AssemblyInfoInputs.cache
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n9\questão n9\obj\Debug\net8.0\questão n9.AssemblyInfo.cs
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n9\questão n9\obj\Debug\net8.0\questão n9.csproj.CoreCompileInputs.cache

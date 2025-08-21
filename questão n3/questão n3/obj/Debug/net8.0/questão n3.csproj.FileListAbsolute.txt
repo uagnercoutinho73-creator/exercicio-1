@@ -1,0 +1,14 @@
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n3\questão n3\obj\Debug\net8.0\questão n3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n3\questão n3\obj\Debug\net8.0\questão n3.AssemblyInfoInputs.cache
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n3\questão n3\obj\Debug\net8.0\questão n3.AssemblyInfo.cs
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n3\questão n3\obj\Debug\net8.0\questão n3.csproj.CoreCompileInputs.cache
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n3\questão n3\bin\Debug\net8.0\questão n3.exe
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n3\questão n3\bin\Debug\net8.0\questão n3.deps.json
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n3\questão n3\bin\Debug\net8.0\questão n3.runtimeconfig.json
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n3\questão n3\bin\Debug\net8.0\questão n3.dll
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n3\questão n3\bin\Debug\net8.0\questão n3.pdb
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n3\questão n3\obj\Debug\net8.0\questão n3.dll
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n3\questão n3\obj\Debug\net8.0\refint\questão n3.dll
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n3\questão n3\obj\Debug\net8.0\questão n3.pdb
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n3\questão n3\obj\Debug\net8.0\questão n3.genruntimeconfig.cache
+C:\Users\uagner59272036\Downloads\senac\lista 1\questão n3\questão n3\obj\Debug\net8.0\ref\questão n3.dll
